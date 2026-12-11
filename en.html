@@ -274,6 +274,9 @@ html[dir="rtl"] .stat b,html[dir="rtl"] .price b,html[dir="rtl"] .demo h3{letter
 h1{font-size:clamp(2.15rem,5vw,3.9rem);line-height:1.22}
 body.en h1{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.16}
 .kicker{color:var(--acc);margin:0 0 18px}
+.hero .kicker{font-size:12px;letter-spacing:.18em;color:var(--ink-2);margin:0 0 22px}
+html[lang="ar"] .hero .kicker{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;letter-spacing:0;font-size:13px;font-weight:500}
+
 .link-quiet{display:inline-flex;align-items:center;gap:9px;color:var(--ink-2);font-size:.92rem;
   border-bottom:1px solid var(--line-2);padding-bottom:3px;
   transition:color .2s var(--ease),border-color .2s var(--ease)}
@@ -347,6 +350,10 @@ html[dir="rtl"] .found .big{letter-spacing:0}
 .reg b{color:var(--ink)}
 @media(max-width:940px){.found{padding:24px 18px}}
 
+.foot-lang{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:1px;margin-inline-start:14px}
+.foot-lang:hover{color:var(--acc);border-color:var(--acc-2)}
+@media (max-width:520px){.top .lang{display:none}}
+
 </style>
 </head>
 <body class="en">
@@ -372,19 +379,11 @@ html[dir="rtl"] .found .big{letter-spacing:0}
 
 <section class="hero" id="hero">
   <div class="wrap hero-in">
-    <p class="mono kicker" data-reveal>AUTOMATION SYSTEMS · SAUDI ARABIA &amp; UAE</p>
-    <h1 data-reveal data-delay="60">The repetitive work<br>moves into a system.<br><em>Not into your team.</em></h1>
-    <p class="lede" data-reveal data-delay="140">We build the systems that answer customers, chase follow-ups, issue invoices and keep the numbers straight. Five parts running as one system, on WhatsApp and one sheet.</p>
+    <p class="mono kicker" data-reveal>AN AUTOMATION SYSTEMS COMPANY</p>
+    <h1 data-reveal data-delay="60">We build systems<br><em>that run companies.</em></h1>
+    <p class="lede" data-reveal data-delay="140">Five parts working as one: replies, follow-ups, invoices, reports and reminders. For companies in Saudi Arabia and the UAE.</p>
     <div class="cta-row" data-reveal data-delay="220">
       <a class="btn" href="https://wa.me/201125750922" target="_blank" rel="noopener">Tell us what eats your time <span class="ar">→</span></a>
-      <a class="link-quiet" href="#demos">or see the demos <span class="ar">→</span></a>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat" data-reveal data-delay="260"><b><span data-count="60">0</span><span class="u">sec</span></b><span class="cap">longest reply time to a message</span></div>
-      <div class="stat" data-reveal data-delay="330"><b><span data-count="5">0</span><span class="u">parts</span></b><span class="cap">running as one system</span></div>
-      <div class="stat" data-reveal data-delay="400"><b><span data-count="1">0</span><span class="u">report</span></b><span class="cap">arrives on its own each morning</span></div>
     </div>
   </div>
 </section>
@@ -500,7 +499,7 @@ html[dir="rtl"] .found .big{letter-spacing:0}
 <footer>
   <div class="wrap foot">
     <span><span class="brand">Talqaei</span> — automation for repetitive work</span>
-    <span class="mono foot-meta"><span class="site">talqaei.com</span><span class="sep">·</span>2026<span class="dot">■</span></span>
+    <span class="mono foot-meta"><span class="site">talqaei.com</span><span class="sep">·</span>2026<span class="dot">■</span><a class="foot-lang" href="index.html" hreflang="ar">العربية</a></span>
   </div>
 </footer>
 

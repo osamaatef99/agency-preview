@@ -335,6 +335,18 @@ a.row:hover .go{color:var(--ink)}
 html[dir="rtl"] .from .big{letter-spacing:0}
 @media(max-width:940px){.lede-s{margin:-14px 0 30px}.flow.five{grid-template-columns:1fr}.from{padding:28px 0}}
 
+/* founding tier strip */
+.found{flex-basis:100%;border:1px solid rgba(200,247,81,.38);background:rgba(200,247,81,.045);
+  padding:30px 26px;margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 20px}
+.found .tag{flex-basis:100%;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.found .big{font-family:var(--head);font-size:clamp(1.45rem,3vw,2.25rem);margin:0;line-height:1.35;letter-spacing:-.01em}
+.found .big b{color:var(--acc);font-weight:700}
+.found .price-note{margin:0;flex-basis:100%;color:var(--muted);font-size:.86rem;max-width:760px}
+html[dir="rtl"] .found .big{letter-spacing:0}
+.reg{font-size:clamp(1.05rem,1.8vw,1.4rem)!important;color:var(--ink-2);font-weight:400}
+.reg b{color:var(--ink)}
+@media(max-width:940px){.found{padding:24px 18px}}
+
 </style>
 </head>
 <body class="en">
@@ -471,10 +483,15 @@ html[dir="rtl"] .from .big{letter-spacing:0}
 <section id="price">
   <div class="wrap">
     <div class="sec-head" data-reveal><span class="mono">05 / Pricing</span><h2>One price, stated before the call</h2></div>
+    <div class="found" data-reveal>
+      <span class="tag">Founding offer · first 3 clients</span>
+      <p class="big">From <b>4,900</b> SAR to set up, and from <b>900</b> SAR a month.</p>
+      <p class="price-note">In exchange for a written review and permission to show the work.</p>
+    </div>
     <div class="price" data-reveal>
       <div><span class="mono">Setup and go-live</span><b>From <span data-count="7500">0</span><small>SAR</small></b><p>Configuring the system on your services, connecting WhatsApp, the sheet and the reminders.</p></div>
       <div><span class="mono">Monthly</span><b>From <span data-count="1500">0</span><small>SAR</small></b><p>Running, monitoring and small changes to the booking flow.</p></div>
-      <div><span class="mono">First two clients</span><b>Setup price</b><p>First month included, in exchange for a written testimonial and permission to show the work.</p></div>
+      <div><span class="mono">Timeline</span><b>Two weeks</b><p>From the call to a running system, depending on channels and branches.</p></div>
     </div>
     <p class="price-note" data-reveal>Final price after a 15-minute call, based on branches and channels. Prices in SAR, excluding VAT.</p>
   </div>

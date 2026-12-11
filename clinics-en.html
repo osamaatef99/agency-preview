@@ -274,6 +274,9 @@ html[dir="rtl"] .stat b,html[dir="rtl"] .price b,html[dir="rtl"] .demo h3{letter
 h1{font-size:clamp(2.15rem,5vw,3.9rem);line-height:1.22}
 body.en h1{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.16}
 .kicker{color:var(--acc);margin:0 0 18px}
+.hero .kicker{font-size:12px;letter-spacing:.18em;color:var(--ink-2);margin:0 0 22px}
+html[lang="ar"] .hero .kicker{font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;letter-spacing:0;font-size:13px;font-weight:500}
+
 .link-quiet{display:inline-flex;align-items:center;gap:9px;color:var(--ink-2);font-size:.92rem;
   border-bottom:1px solid var(--line-2);padding-bottom:3px;
   transition:color .2s var(--ease),border-color .2s var(--ease)}
@@ -346,6 +349,10 @@ html[dir="rtl"] .found .big{letter-spacing:0}
 .reg{font-size:clamp(1.05rem,1.8vw,1.4rem)!important;color:var(--ink-2);font-weight:400}
 .reg b{color:var(--ink)}
 @media(max-width:940px){.found{padding:24px 18px}}
+
+.foot-lang{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:1px;margin-inline-start:14px}
+.foot-lang:hover{color:var(--acc);border-color:var(--acc-2)}
+@media (max-width:520px){.top .lang{display:none}}
 
 </style>
 </head>

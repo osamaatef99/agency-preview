@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Talqaei — WhatsApp booking and reminder systems</title>
-<meta name="description" content="A WhatsApp booking and reminder system for clinics: instant replies, bookings recorded in a sheet, and a reminder 24 hours before the visit.">
+<title>Talqaei — automation for repetitive work</title>
+<meta name="description" content="We build the systems that answer customers, chase follow-ups, issue invoices and keep the numbers straight. Five parts running as one system, for businesses in Saudi Arabia and the UAE.">
 <meta name="theme-color" content="#05070a">
-<meta property="og:title" content="Talqaei — WhatsApp booking and reminder systems">
-<meta property="og:description" content="Instant replies, recorded bookings, a reminder before the appointment.">
+<meta property="og:title" content="Talqaei — automation for repetitive work">
+<meta property="og:description" content="Five parts running as one system: sales, support, invoicing, inventory, reports.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -320,6 +320,21 @@ html[dir="ltr"] .link-quiet:hover .ar{transform:translateX(4px)}
 body.en .word{letter-spacing:.055em;font-size:1.07rem}
 body.en .foot .brand{letter-spacing:.05em}
 
+/* company home: five parts as one system */
+.flow.five{grid-template-columns:repeat(5,1fr)}
+.lede-s{margin:-26px 0 44px;color:var(--ink-2);font-size:1rem;font-weight:300;max-width:660px}
+.from{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0;
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 26px}
+.from .big{font-family:var(--head);font-size:clamp(1.45rem,3vw,2.25rem);margin:0;line-height:1.35;letter-spacing:-.01em}
+.from .big b{color:var(--acc);font-weight:700}
+.from .price-note{margin:0;flex-basis:100%;max-width:720px}
+.from .price-note a{color:var(--acc);border-bottom:1px solid rgba(200,247,81,.35);padding-bottom:1px}
+.row .go{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--acc)}
+a.row:hover .go{color:var(--ink)}
+html[dir="rtl"] .from .big{letter-spacing:0}
+@media(max-width:940px){.lede-s{margin:-14px 0 30px}.flow.five{grid-template-columns:1fr}.from{padding:28px 0}}
+
 </style>
 </head>
 <body class="en">
@@ -329,9 +344,9 @@ body.en .foot .brand{letter-spacing:.05em}
   <div class="wrap top-in">
     <a class="word" href="en.html"><i></i><span class="brand">Talqaei</span></a>
     <nav class="nav">
-      <a href="#problem">Problem</a>
-      <a href="#how">How it works</a>
-      <a href="#demos">Demo</a>
+      <a href="#system">System</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#how">How we work</a>
       <a href="#price">Pricing</a>
     </nav>
     <div class="top-cta">
@@ -345,55 +360,58 @@ body.en .foot .brand{letter-spacing:.05em}
 
 <section class="hero" id="hero">
   <div class="wrap hero-in">
-    <p class="mono kicker" data-reveal>Automation systems · Saudi Arabia &amp; UAE</p>
-    <h1 data-reveal data-delay="60">Messages answered in seconds.<br>Bookings recorded.<br><em>Reminders sent on their own.</em></h1>
-    <p class="lede" data-reveal data-delay="140">A WhatsApp booking and reminder system for clinics: it answers instantly, asks for the service and the preferred time, and writes the booking into a sheet reception can open any time.</p>
+    <p class="mono kicker" data-reveal>AUTOMATION SYSTEMS · SAUDI ARABIA &amp; UAE</p>
+    <h1 data-reveal data-delay="60">The repetitive work<br>moves into a system.<br><em>Not into your team.</em></h1>
+    <p class="lede" data-reveal data-delay="140">We build the systems that answer customers, chase follow-ups, issue invoices and keep the numbers straight. Five parts running as one system, on WhatsApp and one sheet.</p>
     <div class="cta-row" data-reveal data-delay="220">
-      <a class="btn" href="#demos">See the demo <span class="ar">→</span></a>
-      <a class="link-quiet" href="https://wa.me/201125750922" target="_blank" rel="noopener">or message me on WhatsApp <span class="ar">→</span></a>
+      <a class="btn" href="https://wa.me/201125750922" target="_blank" rel="noopener">Tell us what eats your time <span class="ar">→</span></a>
+      <a class="link-quiet" href="#demos">or see the demos <span class="ar">→</span></a>
     </div>
   </div>
   <div class="wrap">
     <div class="stats">
       <div class="stat" data-reveal data-delay="260"><b><span data-count="60">0</span><span class="u">sec</span></b><span class="cap">longest reply time to a message</span></div>
-      <div class="stat" data-reveal data-delay="330"><b><span data-count="24">0</span><span class="u">hours</span></b><span class="cap">reminder before the visit</span></div>
-      <div class="stat" data-reveal data-delay="400"><b><span data-count="1">0</span><span class="u">sheet</span></b><span class="cap">every booking in one place</span></div>
+      <div class="stat" data-reveal data-delay="330"><b><span data-count="5">0</span><span class="u">parts</span></b><span class="cap">running as one system</span></div>
+      <div class="stat" data-reveal data-delay="400"><b><span data-count="1">0</span><span class="u">report</span></b><span class="cap">arrives on its own each morning</span></div>
     </div>
   </div>
 </section>
 
-<section id="problem">
+<section id="system">
   <div class="wrap">
-    <div class="sec-head" data-reveal><span class="mono">01 / The problem</span><h2>Every unanswered message is an appointment booked elsewhere</h2></div>
-    <div class="rows">
-      <div class="row" data-reveal><span class="idx">01</span><div><h3>Slow replies</h3><p>A message arrives in the evening, the reply goes out in the morning. In between, the patient books elsewhere.</p></div></div>
-      <div class="row" data-reveal data-delay="80"><span class="idx">02</span><div><h3>Scattered bookings</h3><p>Some in WhatsApp, some in the reception notebook, and nobody has the real schedule.</p></div></div>
-      <div class="row" data-reveal data-delay="160"><span class="idx">03</span><div><h3>No-shows</h3><p>A confirmed appointment is missed because nobody reminded the patient, and the slot stays empty.</p></div></div>
+    <div class="sec-head" data-reveal><span class="mono">01 / THE SYSTEM</span><h2>Five parts, one system</h2></div>
+    <p class="lede-s" data-reveal data-delay="60">Each part hands to the next, so the work stops passing through a person at every step.</p>
+    <div class="flow five">
+      <div class="node" data-reveal><span class="mono">01</span><h3>Sales follow-up</h3><p>Every new enquiry gets a reply and a follow-up date, and nobody has to remember it.</p></div>
+      <div class="node" data-reveal data-delay="70"><span class="mono">02</span><h3>Support</h3><p>Repeated questions are answered instantly; the hard ones reach a person with the context.</p></div>
+      <div class="node" data-reveal data-delay="140"><span class="mono">03</span><h3>Invoicing</h3><p>Issued on delivery, chased before the due date, recorded in the sheet.</p></div>
+      <div class="node" data-reveal data-delay="210"><span class="mono">04</span><h3>Inventory</h3><p>A warning before stock runs out, and the order comes off the count by itself.</p></div>
+      <div class="node" data-reveal data-delay="280"><span class="mono">05</span><h3>Reports</h3><p>One number each morning: what came in, what is late, what needs a decision.</p></div>
     </div>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <div class="sec-head" data-reveal><span class="mono">02 / How it works</span><h2>Four steps, from the first message to a confirmed visit</h2></div>
+    <div class="sec-head" data-reveal><span class="mono">02 / HOW WE WORK</span><h2>Four steps, from first call to a running system</h2></div>
     <div class="flow">
-      <div class="node" data-reveal><span class="mono">01</span><h3>The patient writes</h3><p>On the clinic's WhatsApp number, as they do today.</p></div>
-      <div class="node" data-reveal data-delay="90"><span class="mono">02</span><h3>Instant reply</h3><p>Shows services and available times, and asks for the preferred slot.</p></div>
-      <div class="node" data-reveal data-delay="180"><span class="mono">03</span><h3>Booking recorded</h3><p>Written to a shared sheet reception can open any time.</p></div>
-      <div class="node" data-reveal data-delay="270"><span class="mono">04</span><h3>Reminder and confirmation</h3><p>A reminder 24 hours before; a "1" reply confirms.</p></div>
+      <div class="node" data-reveal><span class="mono">01</span><h3>We listen</h3><p>A 15-minute call: which repeated task costs the team the most time.</p></div>
+      <div class="node" data-reveal data-delay="90"><span class="mono">02</span><h3>We draw it</h3><p>The path on paper: where it starts, where it ends, what stays with a person.</p></div>
+      <div class="node" data-reveal data-delay="180"><span class="mono">03</span><h3>We build it</h3><p>A system on the channels you already use, ready in one to two weeks.</p></div>
+      <div class="node" data-reveal data-delay="270"><span class="mono">04</span><h3>We run it</h3><p>We watch the first month and adjust, then keep it running monthly.</p></div>
     </div>
   </div>
 </section>
 
 <section id="demos">
   <div class="wrap">
-    <div class="sec-head" data-reveal><span class="mono">03 / Demo</span><h2>Two real builds, each on its own page</h2></div>
+    <div class="sec-head" data-reveal><span class="mono">03 / DEMO</span><h2>Real builds, each on its own page</h2></div>
     <div class="demos">
       <a class="demo" href="demo-clinic.html" data-reveal>
         <div class="shot" aria-hidden="true">
           <div class="mini">
             <div class="mtop"><i></i><i></i><i></i><b>WHATSAPP · CLINIC</b></div>
-            <div class="msg i">Hi, I'd like a cleaning appointment</div>
+            <div class="msg i">Hello, I would like a cleaning appointment</div>
             <div class="msg o">Tomorrow 11:30 or 4:00. Which suits you?</div>
             <div class="typing"><i></i><i></i><i></i></div>
             <div class="row-sheet"><span>11:30 · Ahmed S.</span><span class="ok">✓ Booked</span></div>
@@ -427,50 +445,34 @@ body.en .foot .brand{letter-spacing:.05em}
   </div>
 </section>
 
-<section id="who">
+<section id="solutions">
   <div class="wrap">
-    <div class="sec-head" data-reveal><span class="mono">04 / Who it's for</span><h2>Clinics and centres that run on appointments</h2></div>
-    <div class="cols">
-      <ul class="list" data-reveal>
-        <li><b>Dental clinics</b><span class="n">01</span></li>
-        <li><b>Dermatology and aesthetics</b><span class="n">02</span></li>
-        <li><b>Medical centres and labs</b><span class="n">03</span></li>
-        <li><b>Pharmacies and stores</b><span class="n">04</span></li>
-        <li><b>Service and consulting offices</b><span class="n">05</span></li>
-      </ul>
-      <div data-reveal data-delay="120">
-        <p class="mono" style="margin:0 0 14px">Beyond booking</p>
-        <ul class="list">
-          <li><b>Lead follow-up</b> after the first message</li>
-          <li><b>Automated support</b> on WhatsApp and email</li>
-          <li><b>Invoices</b> from file to sheet</li>
-          <li><b>Stock alerts</b> before items run out</li>
-          <li><b>A daily report</b> that arrives on its own</li>
-        </ul>
-        <p class="list-note">We work remotely with clients in Saudi Arabia and the UAE, in Arabic and English.</p>
-      </div>
+    <div class="sec-head" data-reveal><span class="mono">04 / SOLUTIONS</span><h2>We start from the sector, then build the system it needs</h2></div>
+    <div class="rows">
+      <a class="row" href="clinics-en.html" data-reveal><span class="idx">01</span><div><h3>Clinics and centres</h3><p>Booking and reminders on WhatsApp, and a sheet the front desk opens any time.</p><span class="go">The full solution <span class="ar">→</span></span></div></a>
+      <a class="row" href="https://osamaatef99.github.io/nokhba-demo/" target="_blank" rel="noopener" data-reveal data-delay="70"><span class="idx">02</span><div><h3>Pharmacies and stores</h3><p>A site with catalogue, prices and branches, tied to stock and orders.</p><span class="go">See the site <span class="ar">→</span></span></div></a>
+      <a class="row" href="https://wa.me/201125750922" target="_blank" rel="noopener" data-reveal data-delay="140"><span class="idx">03</span><div><h3>Service and consulting firms</h3><p>Follow-ups, invoices and reports in one path.</p><span class="go">Talk to us <span class="ar">→</span></span></div></a>
     </div>
+    <p class="list-note" data-reveal>We work remotely with clients in Saudi Arabia and the UAE, in Arabic and English.</p>
   </div>
 </section>
 
 <section id="price">
   <div class="wrap">
-    <div class="sec-head" data-reveal><span class="mono">05 / Pricing</span><h2>One price, stated before the call</h2></div>
-    <div class="price" data-reveal>
-      <div><span class="mono">Setup and go-live</span><b><span class="rng" dir="ltr"><span data-count="1500">0</span> – <span data-count="2500">0</span></span><small>SAR</small></b><p>Configuring the system on your services, connecting WhatsApp, the sheet and the reminders.</p></div>
-      <div><span class="mono">Monthly</span><b><span class="rng" dir="ltr"><span data-count="250">0</span> – <span data-count="350">0</span></span><small>SAR</small></b><p>Running, monitoring and small changes to the booking flow.</p></div>
-      <div><span class="mono">First two clients</span><b>Setup price</b><p>First month included, in exchange for a written testimonial and permission to show the work.</p></div>
+    <div class="sec-head" data-reveal><span class="mono">05 / PRICING</span><h2>One price, stated before the call</h2></div>
+    <div class="from" data-reveal>
+      <p class="big">From <b>1,500</b> SAR to set up, and from <b>250</b> SAR a month.</p>
+      <p class="price-note">Final price after a 15-minute call, depending on channels and branches. Clinic pricing sits on the <a href="clinics-en.html#price">clinics page</a>. Prices in SAR, excluding VAT.</p>
     </div>
-    <p class="price-note" data-reveal>Final price after a 15-minute call, based on branches and channels. Prices in SAR, excluding VAT.</p>
   </div>
 </section>
 
 <section class="cta">
   <div class="wrap">
-    <h2 data-reveal>See the system on your own services before any commitment</h2>
-    <p data-reveal data-delay="80">One message, one short call, and we show it running on your services.</p>
+    <h2 data-reveal>Tell us the repeated work that eats your team's time</h2>
+    <p data-reveal data-delay="80">One message, and we show it running on your own case before any commitment.</p>
     <div class="cta-row" data-reveal data-delay="160">
-      <a class="btn" href="https://wa.me/201125750922?text=Hello%2C%20I%20saw%20the%20demo%20and%20would%20like%20the%20details" target="_blank" rel="noopener">WhatsApp <span class="ar">→</span></a>
+      <a class="btn" href="https://wa.me/201125750922" target="_blank" rel="noopener">WhatsApp <span class="ar">→</span></a>
       <a class="btn btn-line" href="mailto:osamaatef40400@gmail.com">Email</a>
     </div>
   </div>
@@ -480,12 +482,12 @@ body.en .foot .brand{letter-spacing:.05em}
 
 <footer>
   <div class="wrap foot">
-    <span><span class="brand">Talqaei</span> — automation systems for clinics and stores</span>
+    <span><span class="brand">Talqaei</span> — automation for repetitive work</span>
     <span class="mono foot-meta"><span class="site">talqaei.com</span><span class="sep">·</span>2026<span class="dot">■</span></span>
   </div>
 </footer>
 
-<a class="sticky-cta" id="stickyCta" href="https://wa.me/201125750922" target="_blank" rel="noopener">Message me on WhatsApp <span class="ar">→</span></a>
+<a class="sticky-cta" id="stickyCta" href="https://wa.me/201125750922" target="_blank" rel="noopener">Message us on WhatsApp <span class="ar">→</span></a>
 
 <script>
 /* Brand name — one place. Change here to rename the company across every page. */

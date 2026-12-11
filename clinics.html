@@ -335,6 +335,18 @@ a.row:hover .go{color:var(--ink)}
 html[dir="rtl"] .from .big{letter-spacing:0}
 @media(max-width:940px){.lede-s{margin:-14px 0 30px}.flow.five{grid-template-columns:1fr}.from{padding:28px 0}}
 
+/* founding tier strip */
+.found{flex-basis:100%;border:1px solid rgba(200,247,81,.38);background:rgba(200,247,81,.045);
+  padding:30px 26px;margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 20px}
+.found .tag{flex-basis:100%;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.found .big{font-family:var(--head);font-size:clamp(1.45rem,3vw,2.25rem);margin:0;line-height:1.35;letter-spacing:-.01em}
+.found .big b{color:var(--acc);font-weight:700}
+.found .price-note{margin:0;flex-basis:100%;color:var(--muted);font-size:.86rem;max-width:760px}
+html[dir="rtl"] .found .big{letter-spacing:0}
+.reg{font-size:clamp(1.05rem,1.8vw,1.4rem)!important;color:var(--ink-2);font-weight:400}
+.reg b{color:var(--ink)}
+@media(max-width:940px){.found{padding:24px 18px}}
+
 </style>
 </head>
 <body>
@@ -471,10 +483,15 @@ html[dir="rtl"] .from .big{letter-spacing:0}
 <section id="price">
   <div class="wrap">
     <div class="sec-head" data-reveal><span class="mono">05 / السعر</span><h2>سعر واحد، معلن قبل المكالمة</h2></div>
+    <div class="found" data-reveal>
+      <span class="tag">العرض التأسيسي · أول 3 عملاء</span>
+      <p class="big">من <b>4,900</b> ريال للتأسيس، ومن <b>900</b> ريال شهرياً.</p>
+      <p class="price-note">مقابل رأي مكتوب وإذن بعرض العمل.</p>
+    </div>
     <div class="price" data-reveal>
       <div><span class="mono">التأسيس والتشغيل</span><b>من <span data-count="7500">0</span><small>ريال</small></b><p>إعداد النظام على خدماتكم، وربط رقم واتساب والجدول والتذكيرات.</p></div>
       <div><span class="mono">الاشتراك الشهري</span><b>من <span data-count="1500">0</span><small>ريال</small></b><p>تشغيل ومتابعة وتعديلات صغيرة على مسار الحجز.</p></div>
-      <div><span class="mono">أول عميلين</span><b>سعر التأسيس</b><p>الشهر الأول دون اشتراك، مقابل شهادة مكتوبة وإذن بعرض العمل.</p></div>
+      <div><span class="mono">مدة التنفيذ</span><b>أسبوعان</b><p>من المكالمة إلى نظام يعمل، حسب عدد القنوات والفروع.</p></div>
     </div>
     <p class="price-note" data-reveal>السعر النهائي بعد مكالمة 15 دقيقة، حسب عدد الفروع والقنوات. الأسعار بالريال السعودي، غير شاملة ضريبة القيمة المضافة.</p>
   </div>
